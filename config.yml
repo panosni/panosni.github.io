@@ -23,7 +23,7 @@ menu:
           weight: 3 
 
 params:
-    description: "I am a Senior Economist at the World Bank, focusing on tax policy and administration in the East Asia and Pacific region. Previously, I was Director of Research at the EU Tax Observatory, Paris School of Economics, economic advisor to finance ministers during the Greek economic crisis and, economist at the European Commission (DG TAXUD and Task Force for Greece)"
+    description: "I am a Senior Economist at the World Bank, managing tax policy and administration in the East Asia and Pacific region. Previously, I was Director of Research at the EU Tax Observatory (now known as the International Tax Observatory) at the Paris School of Economics. I worked on issues of income inequality, international taxation, tax evasion, VAT, and policy solutions for the taxation of wealthy individuals and multinational companies. I was also economic advisor to finance ministers during the Greek economic crisis and economist at the European Commission (DG TAXUD and DG ECFIN)"
     author: Panayiotis Nicolaides
     googleAnalyticsID: "G-QMTGMPMS4L"
     DateFormat: "January 2006"
@@ -50,10 +50,12 @@ params:
     profileMode:
           enabled: true
           title: Panayiotis Nicolaides
-          subtitle: "I am a Senior Economist at the World Bank focusing on tax policy in East Asia and Pacific region.
+          subtitle: "I am a Senior Economist at the World Bank managing tax policy in East Asia and Pacific region.
           <br> <br>
-          Previously, I was Director of Research at the [EU Tax Observatory,](https://www.taxobservatory.eu) [Paris School of Economics.](https://www.parisschoolofeconomics.eu) I worked also at the European Commission and, as special economic advisor to finance ministers during the Greek economic crisis. From 2016-2019, I served as
-          Alternate Member to the Eurogroup Working Group and Alternate Director at European Stability Mechanism's Board of Directors. <br>"
+          Previously, I was Director of Research at the [EU Tax Observatory](https://www.taxobservatory.eu) (now known as the International Tax Observatory) at the [Paris School of Economics.](https://www.parisschoolofeconomics.eu) I worked on issues of income inequality, international taxation, tax evasion, VAT, and policy solutions for the taxation of wealthy individuals and multinational companies.
+          <br> <br>
+          I also worked at DG TAXUD and DG ECFIN of the European Commission and, as special economic advisor to finance ministers during the Greek economic crisis. From 2016-2019, I served as Alternate Member of the Economic and Financial Committee of the EU, of the Eurogroup Working Group, and as
+          Alternate Director at European Stability Mechanism's Board of Directors. <br>"
           imageUrl: "picture.jpg"
           imageWidth: 310
           imageHeight: 425
@@ -66,8 +68,6 @@ params:
             - name: Resume
               url: nicolaides_cv.pdf
     socialIcons:
-            - name: Email
-              url: mailto:pan.nicolaides@gmail.com
             - name: Google Scholar
               url: https://scholar.google.com/citations?user=ZNxFqicAAAAJ&hl=en
             - name: GitHub
@@ -99,3 +99,10 @@ markup:
         endLevel: 2
         ordered: false
         startLevel: 2
+
+# Keep Hugo's generated caches outside the repository folder
+caches:
+    images:
+        dir: :cacheDir/images
+    assets:
+        dir: :cacheDir/assets

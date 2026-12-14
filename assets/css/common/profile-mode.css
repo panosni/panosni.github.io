@@ -18,7 +18,7 @@
 }
 
 .profile .profile_inner h1 {
-    font-size: 40px;
+    font-size: 31px;
 }
 
 .profile img {
@@ -45,4 +45,7 @@
 
 .button:hover {
     background: var(--midpurple);
+}
+.profile .profile_inner > span {
+    text-align: justify;
 }
